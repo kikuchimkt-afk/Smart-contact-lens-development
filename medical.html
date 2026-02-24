@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="スマートコンタクトレンズの医療応用。血糖値モニタリング、緑内障管理、薬物送達、近視抑制など最新ヘルスケア技術を解説。">
+    <title>医療応用 | Smart Contact Lens Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-logo">
+                <span class="logo-icon">👁️</span> Smart CL Hub
+            </a>
+            <button class="menu-toggle"
+                onclick="document.querySelector('.navbar-links').classList.toggle('open')">☰</button>
+            <ul class="navbar-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="technology.html">技術概要</a></li>
+                <li><a href="companies.html">主要企業</a></li>
+                <li><a href="medical.html" class="active">医療応用</a></li>
+                <li><a href="market.html">市場・展望</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-badge">🏥 Medical Applications</div>
+            <h1>医療応用</h1>
+            <p class="subtitle">
+                スマートコンタクトレンズが実現する次世代ヘルスケア。<br>
+                血糖値モニタリング、緑内障管理、薬物送達、近視抑制など<br>
+                医療分野での応用と最新の研究動向を解説します。
+            </p>
+        </section>
+
+        <!-- Market Share -->
+        <section>
+            <div class="section-header">
+                <h2>📊 医療応用の市場シェア（2025年予測）</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-value">45.2%</span>
+                    <span class="stat-label">血糖値モニタリング（最大シェア）</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value">FDA承認</span>
+                    <span class="stat-label">Triggerfish（眼圧モニタリング）</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-value">2026年</span>
+                    <span class="stat-label">Azalea Vision 臨床試験開始予定</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glucose Monitoring -->
+        <section>
+            <h3>🩸 血糖値モニタリング</h3>
+            <div class="content-block">
+                <div class="info-box success">
+                    <h4>💡 なぜ涙液で血糖値を測定できるのか？</h4>
+                    <p>
+                        涙液中のグルコース濃度は血中グルコース濃度と相関関係があることが研究で示されています。
+                        スマートCLに組み込まれたバイオセンサーがこの涙液中のグルコースを検出し、
+                        ワイヤレスでスマートフォンアプリにデータを送信することで、
+                        採血不要のリアルタイム血糖値モニタリングが可能になります。
+                    </p>
+                </div>
+
+                <p>
+                    2025年時点で、血糖値モニタリングはスマートCL市場の<strong>45.2%</strong>を占める最大の応用分野です。
+                    糖尿病患者にとって、従来の指穿刺式グルコース測定に代わる非侵襲的な方法として、
+                    複数の企業・研究機関が開発を進めています。
+                </p>
+
+                <h4>主な開発プレーヤー</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>企業 / 機関</th>
+                                <th>技術アプローチ</th>
+                                <th>状況</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><a href="https://xpanceo.com" target="_blank" class="ext-link">XPANCEO</a></td>
+                                <td>ナノパーティクルによる涙液検出</td>
+                                <td>MWC 2025でプロトタイプ発表</td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.koreabiomed.com/news/articleView.html?idxno=24162"
+                                        target="_blank" class="ext-link">延世大学</a></td>
+                                <td>涙成分リアルタイム分析</td>
+                                <td>2024年に試作品発表</td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.purdue.edu/newsroom/releases/2025/Q1/purdue-smart-soft-contact-lenses-can-monitor-eye-health-in-real-time.html"
+                                        target="_blank" class="ext-link">パデュー大学</a></td>
+                                <td>ハイドロゲルCLバイオセンサー</td>
+                                <td>2025年3月に特許取得・発表</td>
+                            </tr>
+                            <tr>
+                                <td>Google / Novartis</td>
+                                <td>涙液グルコースセンサー</td>
+                                <td>先駆的研究（現在は中断）</td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://inwithcorp.com" target="_blank" class="ext-link">InWith
+                                        Corporation</a></td>
+                                <td>ソフトCL組込型バイオセンサー</td>
+                                <td>プラットフォーム開発中</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="info-box highlight">
+                    <h4>⚠️ 課題：涙液グルコース測定の精度</h4>
+                    <p>
+                        GoogleとNovartisの共同プロジェクト（<a href="https://verily.com" target="_blank"
+                            class="ext-link">Verily</a>）は、
+                        涙液中のグルコース濃度が非常に低く、正確な測定が困難であるとして2018年に開発を終了しています。
+                        この課題を克服するため、新世代のセンサー技術（ナノパーティクル、電気化学センサー等）が研究されています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Glaucoma -->
+        <section>
+            <h3>👁️ 緑内障管理（眼圧モニタリング）</h3>
+            <div class="content-block">
+                <p>
+                    緑内障は世界的な失明原因の一つであり、眼圧（IOP）の変動を正確に把握することが治療の鍵です。
+                    従来の眼科検診では1日数回の測定に限られますが、
+                    スマートCLにより<strong>24時間連続モニタリング</strong>が可能になります。
+                </p>
+
+                <h4>FDA承認製品：Sensimed Triggerfish</h4>
+                <div class="info-box success">
+                    <h4>✅ 唯一のFDA承認スマートCL</h4>
+                    <p>
+                        <a href="https://www.sensimed.ch" target="_blank" class="ext-link">Sensimed
+                            AG</a>が開発したTriggerfishは、
+                        2016年にFDA承認を取得した世界初の眼圧モニタリング用スマートCLです。
+                        使い捨てレンズに組み込まれたセンサーが角膜の曲率変化を検出し、
+                        24時間連続でIOPの変動パターンを記録します。
+                    </p>
+                </div>
+                <p>
+                    参考: <a href="https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150035A.pdf" target="_blank"
+                        class="ext-link">FDA PMA承認文書 (P150035)</a>
+                    |
+                    <a href="https://www.aao.org" target="_blank" class="ext-link">American Academy of Ophthalmology</a>
+                </p>
+
+                <h4>次世代IOPモニタリング</h4>
+                <ul class="styled-list">
+                    <li>
+                        <strong>XPANCEO IOPセンサーレンズ</strong>: MWC 2025で発表。非侵襲的な緑内障管理を実現するプロトタイプ
+                        — <a href="https://www.techradar.com/health-fitness/xpanceo-has-unveiled-five-new-smart-contact-lens-prototypes-at-mwc-to-convince-us-the-future-isnt-about-smart-glasses"
+                            target="_blank" class="ext-link">TechRadar</a>
+                    </li>
+                    <li>
+                        <strong>パデュー大学スマートソフトCL</strong>: IOPの連続モニタリングが可能なハイドロゲルCLを開発。2025年3月発表
+                        — <a href="https://www.purdue.edu/newsroom/releases/2025/Q1/purdue-smart-soft-contact-lenses-can-monitor-eye-health-in-real-time.html"
+                            target="_blank" class="ext-link">Purdue News</a>
+                    </li>
+                    <li>
+                        <strong>ストレッチャブルバイモーダルCL (BCL)</strong>: 睡眠中もIOPと眼球運動を同時モニタリングできる次世代レンズ
+                        — <a href="https://newatlas.com" target="_blank" class="ext-link">New Atlas</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Drug Delivery -->
+        <section>
+            <h3>💊 薬物送達（ドラッグデリバリー）</h3>
+            <div class="content-block">
+                <p>
+                    点眼薬の代替として、コンタクトレンズから持続的に薬剤を徐放する技術が開発されています。
+                    点眼の手間や点眼剤の流出・吸収率の低さといった問題を解決し、
+                    より効果的な薬物投与を実現します。
+                </p>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <span class="card-icon">💧</span>
+                        <h3>薬剤徐放型CL</h3>
+                        <p>
+                            レンズのマトリックス内に薬剤を封入し、装着中に一定速度で薬剤を放出。
+                            感染症治療、抗炎症、アレルギー対策に応用。
+                        </p>
+                    </div>
+                    <div class="card">
+                        <span class="card-icon">🧬</span>
+                        <h3>遺伝子治療対応CL</h3>
+                        <p>
+                            バイオエンジニアリングされたCLが目の疾患に対する遺伝子治療を送達。
+                            角膜疾患や網膜変性症などの治療に期待。
+                        </p>
+                    </div>
+                    <div class="card">
+                        <span class="card-icon">🎯</span>
+                        <h3>オンデマンド放出</h3>
+                        <p>
+                            センサーが症状を検知すると自動で薬剤を放出する「スマート」ドラッグデリバリー。
+                            必要な時に必要な量を投与。
+                        </p>
+                    </div>
+                </div>
+
+                <p style="margin-top: 20px;">
+                    参考: <a href="https://360iresearch.com" target="_blank" class="ext-link">360iResearch - Smart Contact
+                        Lenses Market</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Myopia Control -->
+        <section>
+            <h3>👧 近視抑制（Myopia Control）</h3>
+            <div class="content-block">
+                <p>
+                    世界的に増加する小児・青年の近視に対し、コンタクトレンズによる進行抑制が注目されています。
+                    特にアジア地域では近視の有病率が急増しており、早期からの介入が重要視されています。
+                </p>
+
+                <div class="info-box success">
+                    <h4>✅ CooperVision MiSight 1 day — 日本承認取得</h4>
+                    <p>
+                        <a href="https://www.coopervision.com" target="_blank" class="ext-link">CooperVisionのMiSight 1
+                            day</a>は、
+                        2025年8月に日本政府から<strong>小児の近視矯正と進行抑制の両方</strong>で承認されました。
+                        独自のActivControl®テクノロジーにより、レンズの周辺部で網膜前方にフォーカスを移動させ、
+                        眼軸長の伸長を抑制します。
+                    </p>
+                </div>
+
+                <p>
+                    MiSightは厳格な臨床試験で、近視の進行を平均<strong>59%抑制</strong>することが実証されています。
+                    8歳から15歳を対象とし、使い捨てソフトCLとして日常使用可能です。
+                </p>
+            </div>
+        </section>
+
+        <!-- Vision Enhancement -->
+        <section>
+            <h3>🔍 視覚機能の強化</h3>
+            <div class="content-block">
+                <p>
+                    スマートCLは単なる疾患管理だけでなく、視覚機能そのものを強化する用途でも開発が進んでいます。
+                </p>
+
+                <div class="two-col">
+                    <div class="info-box">
+                        <h4>🌙 低光量視覚強化</h4>
+                        <p>
+                            <a href="https://www.jjvision.com" target="_blank" class="ext-link">Johnson & Johnson
+                                Vision</a>の
+                            Acuvue RevitalensはBrightZone Technologyを搭載し、低光量環境での視覚を改善。
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h4>☀️ 光適応レンズ</h4>
+                        <p>
+                            2018年にFDA承認された<a href="https://www.jjvision.com" target="_blank" class="ext-link">Acuvue
+                                Oasys with Transitions</a>は、
+                            環境光に応じてレンズの色調が変化し、明るい環境での眩しさを軽減。
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h4>🔎 適応フォーカス</h4>
+                        <p>
+                            AIによるリアルタイム焦点調整で、老視患者でも遠近の自動切り替えが可能に。
+                            InWith Corporationが開発中。
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h4>💡 Azalea Vision ALMA</h4>
+                        <p>
+                            <a href="https://azaleavision.com" target="_blank" class="ext-link">Azalea
+                                Vision</a>のALMAシステムは、
+                            液晶技術で入射光を動的に管理。光過敏症・角膜異常の患者の視覚品質を改善。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Medical -->
+        <section>
+            <h3>🔬 その他の医療応用</h3>
+            <div class="content-block">
+                <div class="card-grid">
+                    <div class="card">
+                        <span class="card-icon">🧠</span>
+                        <h3>ストレスモニタリング</h3>
+                        <p>涙液中のコルチゾール濃度を測定し、ストレスレベルをリアルタイムで把握。メンタルヘルス管理に活用。</p>
+                    </div>
+                    <div class="card">
+                        <span class="card-icon">🫀</span>
+                        <h3>ホルモン追跡</h3>
+                        <p>エストラジオール、プロゲステロン、テストステロンなどのホルモンレベルを追跡。不妊治療や更年期管理に応用。</p>
+                    </div>
+                    <div class="card">
+                        <span class="card-icon">🔬</span>
+                        <h3>早期疾病検出</h3>
+                        <p>涙液中の特定バイオマーカーの変動を検知し、がんなどの疾患の早期スクリーニングに活用する研究が進行中。</p>
+                    </div>
+                    <div class="card">
+                        <span class="card-icon">🛡️</span>
+                        <h3>抗菌保護</h3>
+                        <p>グラフェンなどの先進材料による抗菌コーティング。感染リスクを低減しつつUV保護も提供。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sources -->
+        <section class="sources">
+            <h3>📚 主な参考情報</h3>
+            <ul class="source-list">
+                <li><a href="https://www.sensimed.ch" target="_blank">Sensimed AG 公式サイト</a></li>
+                <li><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150035A.pdf" target="_blank">FDA -
+                        Triggerfish PMA</a></li>
+                <li><a href="https://www.purdue.edu/newsroom/releases/2025/Q1/purdue-smart-soft-contact-lenses-can-monitor-eye-health-in-real-time.html"
+                        target="_blank">Purdue University - Smart Soft CL</a></li>
+                <li><a href="https://www.koreabiomed.com/news/articleView.html?idxno=24162" target="_blank">KoreaBiomed
+                        - 延世大学</a></li>
+                <li><a href="https://xpanceo.com" target="_blank">XPANCEO 公式サイト</a></li>
+                <li><a href="https://azaleavision.com" target="_blank">Azalea Vision 公式サイト</a></li>
+                <li><a href="https://www.coopervision.com" target="_blank">CooperVision 公式サイト</a></li>
+                <li><a href="https://www.glaucoma.org" target="_blank">Glaucoma Research Foundation</a></li>
+                <li><a href="https://360iresearch.com" target="_blank">360iResearch</a></li>
+                <li><a href="https://www.futuremarketinsights.com" target="_blank">Future Market Insights</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Smart Contact Lens Hub — スマートコンタクトレンズ情報まとめサイト</p>
+        <p>最終更新: 2025年2月 | 情報は各公式サイト・学術論文・報道資料に基づきます</p>
+    </footer>
+
+</body>
+
+</html>

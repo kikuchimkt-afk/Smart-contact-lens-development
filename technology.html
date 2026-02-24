@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="スマートコンタクトレンズの基盤技術を解説。AR表示、バイオセンシング、無線給電、素材技術、AI統合など。">
+    <title>技術概要 | Smart Contact Lens Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-logo">
+                <span class="logo-icon">👁️</span> Smart CL Hub
+            </a>
+            <button class="menu-toggle"
+                onclick="document.querySelector('.navbar-links').classList.toggle('open')">☰</button>
+            <ul class="navbar-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="technology.html" class="active">技術概要</a></li>
+                <li><a href="companies.html">主要企業</a></li>
+                <li><a href="medical.html">医療応用</a></li>
+                <li><a href="market.html">市場・展望</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-badge">🔧 Technology</div>
+            <h1>技術概要</h1>
+            <p class="subtitle">
+                スマートコンタクトレンズを支える基盤技術——<br>
+                ディスプレイ、センサー、給電、素材、AIそれぞれの最前線を解説します。
+            </p>
+        </section>
+
+        <!-- AR / Display -->
+        <section>
+            <h3>👓 情報表示技術（AR / ディスプレイ）</h3>
+            <div class="content-block">
+                <p>
+                    スマートコンタクトレンズの最も注目される機能の一つが、レンズ上にデジタル情報を直接表示するAR（拡張現実）機能です。
+                    スマートグラスやARヘッドセットに代わる究極の小型化デバイスとして、各社が開発を進めています。
+                </p>
+                <h4>マイクロLEDディスプレイ</h4>
+                <p>
+                    <a href="https://www.mojo.vision" target="_blank" class="ext-link">Mojo Vision</a>は、14,000
+                    ppi（pixels per inch）の超高解像度マイクロLEDディスプレイを開発。
+                    コンタクトレンズ内に直径0.5mm未満のディスプレイを統合し、14倍ズーム機能も備えていました。
+                    2022年にはCEO自身がプロトタイプを装着してテストを行いましたが、資金難により2023年に開発を一時中断しています。
+                </p>
+                <p>
+                    参考: <a
+                        href="https://www.forbes.com/sites/moorinsights/2022/07/01/mojo-vision-achieves-a-milestone-the-ceo-wears-its-smart-contact-lens/"
+                        target="_blank" class="ext-link">Forbes - Mojo Vision CEO Wears Smart Contact Lens</a>
+                </p>
+                <h4>マイクロプロジェクション</h4>
+                <p>
+                    <a href="https://xpanceo.com" target="_blank" class="ext-link">XPANCEO</a>はMWC
+                    2025で、マイクロディスプレイとマイクロプロジェクションシステムを統合したCLプロトタイプを公開。
+                    外部画像ソースに依存せず、レンズ内蔵のディスプレイから直接情報を表示する技術を実現しています。
+                </p>
+                <p>
+                    参考: <a
+                        href="https://www.techradar.com/health-fitness/xpanceo-has-unveiled-five-new-smart-contact-lens-prototypes-at-mwc-to-convince-us-the-future-isnt-about-smart-glasses"
+                        target="_blank" class="ext-link">TechRadar - XPANCEO MWC 2025</a>
+                </p>
+                <h4>ホログラフィー技術</h4>
+                <p>
+                    ホログラフィックオプティクスを利用して、レンズの曲面上に焦点調整可能な画像を形成する研究も進んでいます。
+                    フルカラーで広視野角の映像を実現することが次世代の目標とされています。
+                </p>
+            </div>
+        </section>
+
+        <!-- Biosensing -->
+        <section>
+            <h3>🩸 バイオセンシング技術</h3>
+            <div class="content-block">
+                <p>
+                    涙液に含まれるバイオマーカーを分析することで、非侵襲的に体内の状態をモニタリングする技術です。
+                    採血不要で継続的な健康管理が可能になるため、特に糖尿病患者にとっての革新的ソリューションとして期待されています。
+                </p>
+
+                <h4>検出可能なバイオマーカー</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>バイオマーカー</th>
+                                <th>関連する健康指標</th>
+                                <th>開発状況</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>グルコース</td>
+                                <td>血糖値（糖尿病管理）</td>
+                                <td>複数社が開発中・臨床試験段階</td>
+                            </tr>
+                            <tr>
+                                <td>コルチゾール</td>
+                                <td>ストレスレベル</td>
+                                <td>研究段階</td>
+                            </tr>
+                            <tr>
+                                <td>エストラジオール / プロゲステロン</td>
+                                <td>ホルモンバランス</td>
+                                <td>XPANCEOがプロトタイプ発表</td>
+                            </tr>
+                            <tr>
+                                <td>テストステロン</td>
+                                <td>ホルモンレベル</td>
+                                <td>研究段階</td>
+                            </tr>
+                            <tr>
+                                <td>ビタミン (B1, B2, B3, E, D)</td>
+                                <td>栄養状態</td>
+                                <td>研究段階</td>
+                            </tr>
+                            <tr>
+                                <td>乳酸</td>
+                                <td>運動強度・疲労度</td>
+                                <td>基礎研究段階</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>ナノパーティクルセンサー</h4>
+                <p>
+                    XPANCEOのバイオセンシングCLは、ナノパーティクルを利用して涙液中の微量成分を検出。
+                    蛍光反応や電気化学的変化を読み取ることで、高感度な検出を実現しています。
+                </p>
+                <p>
+                    参考: <a href="https://auganix.org/xpanceo-showcases-five-smart-contact-lens-prototypes-at-mwc-2025/"
+                        target="_blank" class="ext-link">Auganix - XPANCEO MWC 2025 Prototypes</a>
+                </p>
+
+                <h4>韓国の研究動向</h4>
+                <p>
+                    <a href="https://www.koreabiomed.com/news/articleView.html?idxno=24162" target="_blank"
+                        class="ext-link">延世大学</a>の研究チームは2024年に、涙成分からリアルタイムで血糖値を測定するスマートCLを発表。
+                    POSTECHとの共同研究で、2020年と2024年に試作品を公開しています。
+                </p>
+            </div>
+        </section>
+
+        <!-- Power -->
+        <section>
+            <h3>🔋 電力供給・無線給電</h3>
+            <div class="content-block">
+                <p>
+                    超小型デバイスに安全かつ十分な電力を供給することは、スマートCLの最大の技術的課題の一つです。
+                    レンズ内に電池を搭載する方法、ワイヤレスで給電する方法、生体エネルギーを利用する方法などが研究されています。
+                </p>
+
+                <div class="two-col">
+                    <div class="info-box">
+                        <h4>🛜 ワイヤレス給電</h4>
+                        <p>
+                            XPANCEOはコンパニオンデバイスからの完全リモートワイヤレス電力伝送技術を開発。
+                            従来よりも拡張された給電範囲で、日常使用を目指す初の設計。
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h4>🔌 NFC / 近距離通信</h4>
+                        <p>
+                            Azalea VisionのALMAレンズは、NFC対応アンテナを内蔵し、外部デバイスとの通信と同時に電力供給を受ける設計。
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h4>⚡ マイクロバッテリー</h4>
+                        <p>
+                            薄膜リチウムイオン電池やスーパーキャパシタをレンズ内に統合する研究。
+                            エネルギー密度と安全性の両立が課題。
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h4>🌱 バイオ燃料電池</h4>
+                        <p>
+                            涙液中の糖分やアスコルビン酸を燃料として発電するバイオ燃料電池の基礎研究も進行中。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Materials -->
+        <section>
+            <h3>🧪 素材・製造技術</h3>
+            <div class="content-block">
+                <p>
+                    スマートCLは電子部品を組み込むため、従来のソフトコンタクトレンズとは異なる特殊な素材と製造プロセスが必要です。
+                </p>
+
+                <h4>先進材料</h4>
+                <ul class="styled-list">
+                    <li><strong>グラフェン</strong>: 抗菌コーティングとUV保護を兼ねた超薄膜素材。柔軟性と導電性に優れる。</li>
+                    <li><strong>水分保持ポリマー</strong>: 天然涙液膜を模倣し、長時間装着でも快適性を維持。</li>
+                    <li><strong>光適応レンズ</strong>: 環境光に応じて透過率が変化するフォトクロミック技術。ブルーライトフィルタリングも実現。</li>
+                    <li><strong>温度調節ハイドロゲル</strong>: 体温や外気温の変化に応じて水分保持量を調整し、安定した快適性を提供。</li>
+                    <li><strong>薄膜ポリイミド基板</strong>: フレキシブルな電子回路をレンズの曲面に適合させるための基板材料。</li>
+                </ul>
+
+                <h4>シードのオープンソースプラットフォーム</h4>
+                <p>
+                    <a href="https://www.seed.co.jp" target="_blank" class="ext-link">株式会社シード</a>は2025年2月に、スマートCL製造のための
+                    <a href="https://prtimes.jp/main/html/rd/p/000000282.000012969.html" target="_blank"
+                        class="ext-link">汎用プラットフォーム</a>を公開しました。
+                    薄膜ポリイミド基板への実装技術やLSI設計など、ハードウェアからソフトウェアまでの共通アーキテクチャを提供しています。
+                </p>
+                <p>
+                    参考: <a href="https://centuryarks.com" target="_blank" class="ext-link">Century Arks（シード子会社）</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- AI -->
+        <section>
+            <h3>🤖 AI・データ処理</h3>
+            <div class="content-block">
+                <p>
+                    AIはスマートCLにおいて、データの分析から動作の最適化まで幅広い役割を担っています。
+                </p>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>適応フォーカス</h3>
+                        <p>AIがリアルタイムで焦点距離を調整。老視（老眼）患者にも対応し、遠近の自動切り替えを実現。</p>
+                    </div>
+                    <div class="card">
+                        <h3>健康データ分析</h3>
+                        <p>収集したバイオマーカーデータをAIが分析し、健康状態のトレンドや異常を検知。ユーザーにアクショナブルなインサイトを提供。</p>
+                    </div>
+                    <div class="card">
+                        <h3>フィッティング最適化</h3>
+                        <p>個人の目の形状・動きに基づいて、AIがレンズの装着感を最適化。カスタマイズされた快適性を実現。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wireless Data -->
+        <section>
+            <h3>📡 無線通信・データ転送</h3>
+            <div class="content-block">
+                <p>
+                    スマートCLが収集したセンサーデータやAR表示コンテンツを外部デバイスとやり取りするための通信技術も重要な研究分野です。
+                </p>
+
+                <ul class="styled-list">
+                    <li><strong>無線データ伝送アンテナ</strong>: XPANCEOのData ReadingモデルはCL内蔵アンテナでリアルタイムデータ転送を実現</li>
+                    <li><strong>Bluetooth Low Energy (BLE)</strong>: 低消費電力での近距離通信。ただしCLレベルでの実装は電力課題あり</li>
+                    <li><strong>NFC</strong>: Azalea Visionが採用。近距離・低電力で通信と給電を両立</li>
+                    <li><strong>ネックブリッジ方式</strong>: 一部のプロトタイプでは首に装着するブリッジデバイスを経由してスマートフォンと接続</li>
+                </ul>
+                <p>
+                    参考: <a href="https://auganix.org/xpanceo-showcases-five-smart-contact-lens-prototypes-at-mwc-2025/"
+                        target="_blank" class="ext-link">Auganix - XPANCEO Smart Contact Lens Prototypes</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- Tech Challenges -->
+        <section>
+            <h3>⚠️ 技術的課題</h3>
+            <div class="content-block">
+                <div class="card-grid">
+                    <div class="info-box highlight">
+                        <h4>🔋 電力問題</h4>
+                        <p>安全かつ十分な電力を超小型のレンズ内で確保することが最大の課題。現在のプロトタイプはバッテリー容量に限界あり。</p>
+                    </div>
+                    <div class="info-box highlight">
+                        <h4>🏗️ 小型化</h4>
+                        <p>高度な電子部品を直径14mm程度のレンズ内に統合しつつ、透明性と快適性を維持する必要がある。</p>
+                    </div>
+                    <div class="info-box highlight">
+                        <h4>🌡️ 発熱管理</h4>
+                        <p>電子部品の発熱が角膜に与える影響を最小限に抑える冷却・放熱設計が必要。</p>
+                    </div>
+                    <div class="info-box highlight">
+                        <h4>🧬 生体適合性</h4>
+                        <p>長時間装着に耐えうる生体適合性と、角膜への酸素透過性を確保する素材設計が不可欠。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sources -->
+        <section class="sources">
+            <h3>📚 主な参考情報</h3>
+            <ul class="source-list">
+                <li><a href="https://www.techradar.com/health-fitness/xpanceo-has-unveiled-five-new-smart-contact-lens-prototypes-at-mwc-to-convince-us-the-future-isnt-about-smart-glasses"
+                        target="_blank">TechRadar - XPANCEO MWC 2025</a></li>
+                <li><a href="https://auganix.org/xpanceo-showcases-five-smart-contact-lens-prototypes-at-mwc-2025/"
+                        target="_blank">Auganix - XPANCEO Prototypes</a></li>
+                <li><a href="https://prtimes.jp/main/html/rd/p/000000282.000012969.html" target="_blank">PR TIMES - シード
+                        プラットフォーム</a></li>
+                <li><a href="https://www.seed.co.jp" target="_blank">株式会社シード 公式サイト</a></li>
+                <li><a href="https://www.mojo.vision" target="_blank">Mojo Vision 公式サイト</a></li>
+                <li><a href="https://xpanceo.com" target="_blank">XPANCEO 公式サイト</a></li>
+                <li><a href="https://azaleavision.com" target="_blank">Azalea Vision 公式サイト</a></li>
+                <li><a href="https://www.koreabiomed.com/news/articleView.html?idxno=24162" target="_blank">KoreaBiomed
+                        - 延世大学 スマートCL</a></li>
+                <li><a href="https://www.forbes.com/sites/moorinsights/2022/07/01/mojo-vision-achieves-a-milestone-the-ceo-wears-its-smart-contact-lens/"
+                        target="_blank">Forbes - Mojo Vision Milestone</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Smart Contact Lens Hub — スマートコンタクトレンズ情報まとめサイト</p>
+        <p>最終更新: 2025年2月 | 情報は各公式サイト・学術論文・報道資料に基づきます</p>
+    </footer>
+
+</body>
+
+</html>
